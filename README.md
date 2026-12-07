@@ -1,1 +1,3 @@
 # engineering-journal
+
+Diario público de mi aprendizaje como estudiante de ingeniería, con un enfoque 100% práctico en Software, Ciberseguridad, AI, Cloud y Data Engineering. Parto de Python básico y SQL hasta JOINs, y voy mes a mes: primero fundamentos de ingeniería y consolidar Python y SQL, y después terminal Linux, APIs, Docker, cloud y datos. Cada trimestre construiré un proyecto integrador de 2 semanas que junte todo lo aprendido. Mi objetivo es decidir mi especialización antes de agosto y dejar un portfolio ejecutable por el camino. Aquí guardo mis notas (Fundamentos/), manuales de referencia (Manual/) y, más adelante, los enlaces a mis proyectos.
