@@ -1,4 +1,4 @@
-DevTools
+# DevTools
 
 1. ¿Cuántas peticiones se hicieron en total y cuál fue la más lenta?
 2. Elige una petición y anota su método (GET/POST), su código de estado (200, 301, 404...) y 2-3 headers de la respuesta.
@@ -6,11 +6,11 @@ DevTools
 4. Busca una petición que devuelva JSON (filtro Fetch/XHR) y mira su contenido en la pestaña Response.
 
 
-GitHub
+**GitHub**
 
 1. 297 requests. La más lenta fue "https://github.com/urdodev/engineering-journal"
 
-2.
+2. 
 Request: https://github.githubassets.com/assets/CopilotImmersiveEmbedded-C9Doupyw.css
 METHOD: GET
 STATE_CODE: 200
@@ -26,11 +26,11 @@ referer
 Contenido: {"mode":"none"}
 
 
-MARCA
+**MARCA**
 
 1. 237 requests. La más lenta fue "https://accounts.google.com/gsi/client"
 
-2.
+2. 
 Request: https://securepubads.g.doubleclick.net/tag/js/gpt.js
 METHOD: GET
 STATE_CODE: 307 internal redirect
@@ -50,11 +50,11 @@ Contenido:
     "bt": []
 }
 
-UPC
+**UPC**
 
 1. 55 requests. La más lenta fue "https://www.upc.edu/es/media/destacats-home/carrusel-ranquings/carrusel_cast_8.jpg"
 
-2.
+2. 
 Request: https://www.upc.edu/++theme++homeupc/assets/fonts/roboto/KFOlCnqEu92Fr1MmSU5fBBc4.woff2
 METHOD: GET
 STATE_CODE: 200
